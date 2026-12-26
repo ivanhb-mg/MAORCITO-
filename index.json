@@ -1,0 +1,22 @@
+{
+  "name": "Maorcito",
+  "short_name": "Maorcito",
+  "description": "La app de ustedes dos",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#6b3fb0",
+  "theme_color": "#d92f5d",
+  "icons": [
+    { "src": "index.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "index.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Chat", "url": "./#chat", "icons": [{ "src": "index.png", "sizes": "512x512" }] },
+    { "name": "Avatar", "url": "./#avatar", "icons": [{ "src": "index.png", "sizes": "512x512" }] },
+    { "name": "Mapa", "url": "./#mapa", "icons": [{ "src": "index.png", "sizes": "512x512" }] }
+  ]
+}
